@@ -1,20 +1,24 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# Smart UIMS Deployment
 
-This contains everything you need to run your app locally.
+This project is a modern React SPA using Browser-native ESM and Tailwind CSS.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1or-DhBAvGXvHpaWBIagG-TPE9D9hnAEw
+## Deployment to Vercel
 
-## Run Locally
+1. **Create a GitHub Repository**: Push all the files in this project to a new repository on GitHub.
+2. **Connect to Vercel**: 
+   - Log in to [Vercel](https://vercel.com).
+   - Click **New Project**.
+   - Select your GitHub repository.
+3. **Configure**: 
+   - The Framework Preset should be **Other** or **Static**.
+   - The Build Command can be left empty.
+   - The Output Directory can be left as `.` (root).
+4. **Deploy**: Click the **Deploy** button.
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Local Development
+To run this project locally, simply use a static file server:
+```bash
+npx serve .
+```
+Or open `index.html` in a modern browser that supports ESM.
