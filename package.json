@@ -5,7 +5,8 @@
   "description": "Smart University Information Management System",
   "private": true,
   "scripts": {
-    "start": "npx serve ."
+    "start": "npx serve .",
+    "build": "echo 'Static deployment: No build step required.'"
   },
   "keywords": [],
   "author": "",
